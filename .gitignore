@@ -1,5 +1,8 @@
-# Local reference material and simulation artifacts
-reference/
+# Keep the cited thesis and exclude other local reference files.
+/reference/*
+!/reference/Naruoka_2007_Masters_Thesis.pdf
+
+# Simulation artifacts
 slprj/
 *_ert_rtw/
 *_grt_rtw/

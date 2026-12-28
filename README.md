@@ -17,6 +17,8 @@ The Japanese and English editions are independent Simulink models. Each generate
 | ブロック索引 / Block explorer | [HTML](docs/ja/ThesisLab_Block_Explorer_JA.html) | [HTML](docs/en/ThesisLab_Block_Explorer_EN.html) |
 | 比較実験の集計 / Reference statistics | [CSV](ThesisLab/results/comparison/summary.csv) | [CSV](ThesisLab_EN/results/comparison/summary.csv) |
 
+**修士論文原文 / Original master's thesis**　[GitHubで参照 / View on GitHub](reference/Naruoka_2007_Masters_Thesis.pdf) · [PDFを直接開く / Open PDF](https://raw.githubusercontent.com/flyisealion/quaternion-ins-gnss/main/reference/Naruoka_2007_Masters_Thesis.pdf)（日本語 / Japanese, 151 pages, 10.5 MiB）
+
 ## 実行方法
 
 1. GitHub の **Code → Download ZIP** で全体を取得して展開するか、リポジトリをクローンします。動作確認環境は MATLAB / Simulink R2026a です。
@@ -52,9 +54,11 @@ The initial fix initializes the state. The next 600 fixes update the filter. The
 
 ## 文献 / References
 
-成岡優『低精度MEMSセンサと汎用GPS受信機の融合による高精度航法システムの研究』（2007年）を参考に作成したシミュレーションです。原文は同梱していません。モデル内の式番号と公開文献の対応は理論解説の第9節、文献一覧は第10節に掲載しています。
+成岡優『[低精度MEMSセンサと汎用GPS受信機の融合による高精度航法システムの研究](reference/Naruoka_2007_Masters_Thesis.pdf)』（修士論文、2007年2月19日）。
 
-The original master's thesis is not included or required to run the models. Sections 9 and 10 of the theory guide relate the equations to published work and distinguish the model's numerical choices from the published algorithms.
+モデル内の式番号は原論文に対応しています。航法計算は第3章、数値実験は第4章を参照してください。[理論解説](docs/ja/ThesisLab_Public_Literature_JA.pdf)の第9節に公開文献との対応表、第10節に文献一覧があります。
+
+The [original master's thesis by Masaru Naruoka](reference/Naruoka_2007_Masters_Thesis.pdf) is included in Japanese. Chapters 3 and 4 cover the navigation algorithm and numerical experiments. Sections 9 and 10 of the [English theory guide](docs/en/ThesisLab_Public_Literature_EN.pdf) relate the thesis equations to other publications and distinguish implementation choices from the published algorithms.
 
 - [成岡・土屋（2006）MEMSセンサを用いた低コストINS/GPS複合航法システム](https://fenrir.naruoka.org/download/autopilot/TeX/2006_nenkai/2006_nenkai.pdf)
 - [Naruoka and Tsuchiya (2008), High-Performance Navigation System with Integration of Low-Precision MEMS INS and General-Purpose GPS](https://doi.org/10.2322/tjsass.50.284)
