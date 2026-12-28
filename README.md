@@ -2,6 +2,14 @@
 
 **Quaternion-based INS/GNSS navigation in MATLAB and Simulink**
 
+<p align="center">
+  <a href="docs/figures/trajectory.png"><img src="docs/figures/trajectory.png" width="51.6%" alt="旋回軌跡・水平位置誤差・高度 / Trajectory, horizontal error and height"></a>
+  <a href="docs/figures/velocity-attitude.png"><img src="docs/figures/velocity-attitude.png" width="46.4%" alt="速度と姿勢 / Velocity and attitude"></a>
+  <br>
+  <a href="docs/figures/imu.png"><img src="docs/figures/imu.png" width="48.6%" alt="加速度計・ジャイロの模擬出力 / Simulated accelerometer and gyro measurements"></a>
+  <a href="docs/figures/diagnostics-ja.png"><img src="docs/figures/diagnostics-ja.png" width="49.4%" alt="フィルタ診断とジャイロバイアス推定 / Filter diagnostics and gyro bias estimation"></a>
+</p>
+
 位置と姿勢をそれぞれクォータニオンで表し、慣性航法の推定値を GPS の位置・速度観測で補正する数値シミュレーションです。水平円旋回を対象に、基準軌道、INS 単独、INS/GNSS 複合航法の結果を比較できます。
 
 The Japanese and English editions are independent Simulink models. Each generates a reference trajectory, IMU readings and GPS fixes. A loosely coupled error-state extended Kalman filter estimates the navigation errors. The model uses separate quaternions for position and attitude.
