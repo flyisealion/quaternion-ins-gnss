@@ -1,0 +1,6 @@
+* -text
+*.slx binary
+*.docx binary
+*.pdf binary
+*.html -diff
+
